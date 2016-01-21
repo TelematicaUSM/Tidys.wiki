@@ -1,0 +1,1 @@
+![Image that shows the design of the "alternatives" module.](http://www.aa.cganterh.net/github_images/alternatives_design.jpg)
