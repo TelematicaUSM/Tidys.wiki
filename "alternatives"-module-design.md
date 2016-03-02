@@ -23,4 +23,6 @@ Messages
 | close.students |    d    |     -     | `message.filter.student` |               -               |
 | close.clients  |    w    |  client   |            -             |               -               |
 
+![Image that shows the design of the "alternatives" module.](http://www.aa.cganterh.net/github_images/alternatives_design.svg)
+
 ![Image that shows the design of the "alternatives" module.](http://www.aa.cganterh.net/github_images/alternatives_design.jpg)
