@@ -17,7 +17,7 @@ Messages
 | -------------- |:-------:|:---------:|:------------------------:|:-----------------------------:|
 | launch         |    w    |  server   |            -             |         question_data         |
 | spread         |    d    |     -     | `message.filter.course`  | question_data, db_document_id |
-| show           |    w    |  client   |            -             |      question_data-answer     |
+| show           |    w    |  client   |            -             |      question_data-correct_answer|
 | answer         |    w    |  server   |            -             |          alternative          |
 | update         |    d    |     -     | `message.filter.teacher` |               -               |
 | results        |    w    |  client   |            -             |          percentages          |
