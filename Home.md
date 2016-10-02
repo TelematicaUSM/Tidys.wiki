@@ -1,7 +1,7 @@
-EduRT Wiki
+Tidys Wiki
 ==========
 
 Design
 ------
 
-*   ["alternatives" module](https://github.com/TelematicaUSM/EduRT/wiki/%22alternatives%22-module-design)
+*   ["alternatives" module](https://github.com/TelematicaUSM/Tidys/wiki/%22alternatives%22-module-design)
